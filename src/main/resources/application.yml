@@ -1,1 +1,21 @@
-spring.application.name=TIL_SpringAI
+server:
+  port: 8787
+  servlet:
+    context-path: /til
+
+spring:
+  application:
+    name: TIL_SpringAI
+
+  http:
+    client:
+      factory: jdk
+  ai:
+    anthropic:
+      api-key:
+      chat:
+        options:
+          model: claude-sonnet-4-5
+    chat:
+      client:
+        enabled: true
